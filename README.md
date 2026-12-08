@@ -46,7 +46,7 @@ GOOGLE_API_KEY=your_google_api_key_here
 # Scalekit Configuration
 SCALEKIT_CLIENT_ID=your_scalekit_client_id
 SCALEKIT_CLIENT_SECRET=your_scalekit_client_secret
-SCALEKIT_ENV_URL=your_scalekit_environment_url
+SCALEKIT_ENVIRONMENT_URL=your_scalekit_environment_url
 ```
 
 ## Using a different model
